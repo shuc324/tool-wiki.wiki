@@ -1,1 +1,1 @@
-Welcome to the tool-wiki wiki!
+Welcome to the tool-wiki!
